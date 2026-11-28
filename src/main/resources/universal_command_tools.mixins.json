@@ -5,6 +5,7 @@
   "compatibilityLevel": "JAVA_17",
   "refmap": "universal_command_tools.refmap.json",
   "mixins": [
+    "AnvilMenuMixin",
     "ItemStackMixin"
   ],
   "injectors": {
